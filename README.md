@@ -30,8 +30,8 @@ Stili shtresor: prezantimi, logjika e biznesit, qasja në të dhëna. Një shtre
 3. Në folderin `frontend`:
 
 ```
-npm install
-npm run dev
+npm.cmd install
+npm.cmd run dev
 ```
 
 4. Faqja hapet në http://localhost:5173
