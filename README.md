@@ -8,8 +8,8 @@ Projekt në lëndën Dizajni i Sistemit të Softuerit, Kolegji UBT, 2026.
 
 | Anëtari | Moduli | Paketat / klasat |
 |---|---|---|
-| Enis Shehu | Terminet | `presentation/terminet`, `business/terminet`, `data/terminet`, `frontend/src/terminet` |
-| Sami Mehmeti | Pjesëmarrja | `presentation/pjesemarrja`, `business/pjesemarrja`, `data/pjesemarrja`, `frontend/src/pjesemarrja` |
+| Sami Mehmeti | Terminet | `presentation/terminet`, `business/terminet`, `data/terminet`, `frontend/src/terminet` |
+| Enis Shehu | Pjesëmarrja | `presentation/pjesemarrja`, `business/pjesemarrja`, `data/pjesemarrja`, `frontend/src/pjesemarrja` |
 | Ensar Rudi | Njoftimet | `presentation/njoftimet`, `business/njoftimet`, `business/ngjarjet`, `data/njoftimet`, `frontend/src/njoftimet` |
 | Të gjithë | Puna e përbashkët | paketat `perbashket` dhe `perdoruesit`, folderët `database` dhe `docs` |
 
