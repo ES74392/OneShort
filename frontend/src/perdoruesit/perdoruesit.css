@@ -1,0 +1,72 @@
+.hyrja {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+}
+
+.hyrja-fusha {
+  background: var(--zhurma), var(--boja);
+  color: var(--letra);
+  padding: 32px 56px 56px;
+  display: flex;
+  flex-direction: column;
+}
+
+.hyrja-grafika {
+  max-width: 600px;
+  margin: auto 0;
+  padding: 24px 0;
+}
+
+.hyrja-fusha h1 {
+  font-size: 56px;
+  margin-bottom: 8px;
+}
+
+.hyrja-fusha p:last-child {
+  font-size: 17px;
+  color: #b9b2a5;
+}
+
+.hyrja-forma {
+  background: var(--letra);
+  border-left: 2px dashed rgba(0, 0, 0, 0.35);
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.hyrja-forma > * {
+  width: 100%;
+  max-width: 400px;
+}
+
+.hyrja-forma h2 { font-size: 34px; }
+
+@media (max-width: 860px) {
+  .hyrja { grid-template-columns: 1fr; }
+  .hyrja-fusha { padding: 20px 20px 28px; }
+  .hyrja-grafika { padding: 16px 0; }
+  .hyrja-fusha h1 { font-size: 38px; }
+  .hyrja-forma { padding: 28px 20px 48px; }
+}
+
+/* Përdoruesit në panel */
+.kerkimi {
+  max-width: 360px;
+  margin-bottom: 16px;
+}
+
+.vula-bllokuar {
+  display: inline-block;
+  margin-left: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--vula);
+  border: 2px solid var(--vula);
+  border-radius: 3px;
+  padding: 0 6px;
+  transform: rotate(-4deg);
+}
