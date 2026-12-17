@@ -1,0 +1,52 @@
+.numri-njoftimeve {
+  background: var(--vula);
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 10px;
+  padding: 1px 8px;
+}
+
+.njoftimet {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+}
+
+.njoftimet:not(:empty) { border-top: 3px double var(--teksti); }
+
+.njoftimet button {
+  font: inherit;
+  color: inherit;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 14px 20px;
+  text-align: left;
+  background: var(--letra);
+  border: none;
+  border-bottom: 1px solid var(--vija);
+  border-left: 4px solid transparent;
+  cursor: pointer;
+}
+
+.njoftimet button:hover { background: #ece6d9; }
+
+.njoftimet .i-ri button {
+  border-left-color: var(--vula);
+  font-weight: 500;
+}
+
+.njoftimet time {
+  color: var(--zbehte);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .njoftimet button {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
