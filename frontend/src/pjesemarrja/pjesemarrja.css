@@ -1,0 +1,138 @@
+.bashkohu {
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+}
+
+.bashkohu label { width: 100%; }
+
+.lojtaret { margin-top: 40px; }
+
+.lojtaret ul {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  border-top: 3px double var(--teksti);
+}
+
+.lojtaret li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 20px;
+  background: var(--letra);
+  border-bottom: 1px solid var(--vija);
+}
+
+.lojtaret li strong { margin-right: 10px; }
+.lojtaret .bosh { padding: 8px 0 0; }
+.lojtaret .bosh + ul { display: none; }
+
+.vendimi {
+  display: flex;
+  gap: 8px;
+}
+
+.rreshti-cmimi .gjendja { font-size: 17px; }
+
+@media (max-width: 600px) {
+  .lojtaret li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.lojtaret a { color: inherit; }
+.lojtaret .ndihme { margin-top: 4px; }
+
+/* Besueshmëria e lojtarit */
+.besueshmeria {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 0 6px;
+  margin-left: 6px;
+  border: 1.5px solid currentColor;
+  white-space: nowrap;
+}
+
+.besueshmeria.larte { color: var(--fusha); }
+.besueshmeria.mesme { color: #a85400; }
+.besueshmeria.ulet { color: var(--vula); }
+.besueshmeria.e-re { color: var(--zbehte); }
+
+/* Mungesa si vulë mbi rresht */
+.lojtaret li.mungoi > span:first-child { color: var(--zbehte); }
+
+.vula-mungese {
+  display: inline-block;
+  margin-left: 10px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--vula);
+  border: 2px solid var(--vula);
+  border-radius: 3px;
+  padding: 0 6px;
+  transform: rotate(-4deg);
+}
+
+/* Profili */
+.profili {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.karta-lojtarit {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: var(--letra);
+  box-shadow: 0 8px 14px -6px rgba(0, 0, 0, 0.3);
+}
+
+.karta-lojtarit > div {
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--zbehte);
+}
+
+.karta-lojtarit > div + div { border-left: 2px dashed rgba(0, 0, 0, 0.25); }
+
+.karta-lojtarit .numri {
+  font-family: 'Zilla Slab', serif;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--teksti);
+}
+
+.karta-lojtarit .besueshmeria {
+  font-size: 22px;
+  margin: 10px 0 8px;
+  padding: 2px 10px;
+  align-self: flex-start;
+  transform: rotate(-3deg);
+}
+
+.profili-forma {
+  background: var(--letra);
+  padding: 24px;
+  box-shadow: 0 8px 14px -6px rgba(0, 0, 0, 0.3);
+}
+
+.profili-ndihme {
+  margin-top: 20px;
+  max-width: 640px;
+  font-size: 13px;
+}
+
+@media (max-width: 760px) {
+  .profili { grid-template-columns: 1fr; }
+  .karta-lojtarit .numri { font-size: 40px; }
+  .karta-lojtarit > div { padding: 18px 12px; }
+}
